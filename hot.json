@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06",
+ "updatedAt": "2026-12-08",
  "source": "Apple Music Japan トップソング（最も再生された曲）",
  "items": [
   {
@@ -28,6 +28,14 @@
   },
   {
    "rank": 4,
+   "title": "告白",
+   "artist": "Ayumu Imazu",
+   "songId": "ayumu-imazu-7df9d4a1",
+   "releaseDate": "2026-12-04",
+   "url": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD/6838556083?i=6838556084"
+  },
+  {
+   "rank": 5,
    "title": "It's Me",
    "artist": "ILLIT",
    "songId": "it-s-me-illit",
@@ -35,7 +43,7 @@
    "url": "https://music.apple.com/jp/album/its-me/1894837142?i=1894837345"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "title": "しわあわせ",
    "artist": "Vaundy",
    "songId": "dome-tour-2026-silence-vaundy-2",
@@ -43,20 +51,12 @@
    "url": "https://music.apple.com/jp/album/%E3%81%97%E3%82%8F%E3%81%82%E3%82%8F%E3%81%9B/1706829225?i=1706829387"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "title": "好きすぎて滅!",
    "artist": "M!LK",
    "songId": "m-lk-09905769",
    "releaseDate": "2025-10-27",
    "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%99%E3%81%8E%E3%81%A6%E6%BB%85/1846753945?i=1846753946"
-  },
-  {
-   "rank": 7,
-   "title": "告白",
-   "artist": "Ayumu Imazu",
-   "songId": "ayumu-imazu-7df9d4a1",
-   "releaseDate": "2026-12-04",
-   "url": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD/6838556083?i=6838556084"
   },
   {
    "rank": 8,
@@ -84,14 +84,6 @@
   },
   {
    "rank": 11,
-   "title": "爆裂愛してる",
-   "artist": "M!LK",
-   "songId": "m-lk-a0968532",
-   "releaseDate": "2026-02-18",
-   "url": "https://music.apple.com/jp/album/%E7%88%86%E8%A3%82%E6%84%9B%E3%81%97%E3%81%A6%E3%82%8B/1869537741?i=1869537742"
-  },
-  {
-   "rank": 12,
    "title": "花束",
    "artist": "back number",
    "songId": "back-number-hanataba",
@@ -99,12 +91,20 @@
    "url": "https://music.apple.com/jp/album/%E8%8A%B1%E6%9D%9F/1451570468?i=1451570480"
   },
   {
-   "rank": 13,
+   "rank": 12,
    "title": "ヒロイン",
    "artist": "back number",
    "songId": "heroine",
    "releaseDate": "2015-01-21",
    "url": "https://music.apple.com/jp/album/%E3%83%92%E3%83%AD%E3%82%A4%E3%83%B3/1451566360?i=1451566361"
+  },
+  {
+   "rank": 13,
+   "title": "爆裂愛してる",
+   "artist": "M!LK",
+   "songId": "m-lk-a0968532",
+   "releaseDate": "2026-02-18",
+   "url": "https://music.apple.com/jp/album/%E7%88%86%E8%A3%82%E6%84%9B%E3%81%97%E3%81%A6%E3%82%8B/1869537741?i=1869537742"
   },
   {
    "rank": 14,
@@ -124,19 +124,19 @@
   },
   {
    "rank": 16,
-   "title": "クリスマスソング",
-   "artist": "back number",
-   "songId": "back-number-christmas-song",
-   "releaseDate": "2015-11-18",
-   "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%BD%E3%83%B3%E3%82%B0/1451567625?i=1451567627"
-  },
-  {
-   "rank": 17,
    "title": "ハッピーエンド",
    "artist": "back number",
    "songId": "happy-end",
    "releaseDate": "2016-11-16",
    "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%A8%E3%83%B3%E3%83%89/1451567750?i=1451567751"
+  },
+  {
+   "rank": 17,
+   "title": "クリスマスソング",
+   "artist": "back number",
+   "songId": "back-number-christmas-song",
+   "releaseDate": "2015-11-18",
+   "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%BD%E3%83%B3%E3%82%B0/1451567625?i=1451567627"
   },
   {
    "rank": 18,
@@ -156,19 +156,19 @@
   },
   {
    "rank": 20,
-   "title": "lulu.",
-   "artist": "Mrs. GREEN APPLE",
-   "songId": "lulu-mrs-green-apple",
-   "releaseDate": "2026-01-12",
-   "url": "https://music.apple.com/jp/album/lulu/1867354077?i=1867354081"
-  },
-  {
-   "rank": 21,
    "title": "高嶺の花子さん",
    "artist": "back number",
    "songId": "kogareru",
    "releaseDate": "2013-06-26",
    "url": "https://music.apple.com/jp/album/%E9%AB%98%E5%B6%BA%E3%81%AE%E8%8A%B1%E5%AD%90%E3%81%95%E3%82%93/1451567957?i=1451567963"
+  },
+  {
+   "rank": 21,
+   "title": "lulu.",
+   "artist": "Mrs. GREEN APPLE",
+   "songId": "lulu-mrs-green-apple",
+   "releaseDate": "2026-01-12",
+   "url": "https://music.apple.com/jp/album/lulu/1867354077?i=1867354081"
   },
   {
    "rank": 22,
@@ -180,6 +180,14 @@
   },
   {
    "rank": 23,
+   "title": "エバーグリーン",
+   "artist": "Official髭男dism",
+   "songId": "official-dism-2-2-2-2-2-2",
+   "releaseDate": "2026-12-01",
+   "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%90%E3%83%BC%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3/6834199101?i=6834199103"
+  },
+  {
+   "rank": 24,
    "title": "Soranji",
    "artist": "Mrs. GREEN APPLE",
    "songId": "soranji-mrs-green-apple",
@@ -187,20 +195,12 @@
    "url": "https://music.apple.com/jp/album/soranji/1648865573?i=1648865575"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "title": "Blue Jeans",
    "artist": "HANA",
    "songId": "blue-jeans-hana-d2670c8f",
    "releaseDate": "2025-07-14",
    "url": "https://music.apple.com/jp/album/blue-jeans/1821849174?i=1821849522"
-  },
-  {
-   "rank": 25,
-   "title": "エバーグリーン",
-   "artist": "Official髭男dism",
-   "songId": "official-dism-2-2-2-2-2-2",
-   "releaseDate": "2026-12-01",
-   "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%90%E3%83%BC%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3/6834199101?i=6834199103"
   },
   {
    "rank": 26,
@@ -236,11 +236,11 @@
   },
   {
    "rank": 30,
-   "title": "Subtitle",
-   "artist": "Official髭男dism",
-   "songId": "subtitle",
-   "releaseDate": "2022-10-12",
-   "url": "https://music.apple.com/jp/album/subtitle/1648108987?i=1648108988"
+   "title": "運命さがし",
+   "artist": "マカロニえんぴつ",
+   "songId": "song-810ef7fe",
+   "releaseDate": "2026-09-16",
+   "url": "https://music.apple.com/jp/album/%E9%81%8B%E5%91%BD%E3%81%95%E3%81%8C%E3%81%97/6799944399?i=6799944400"
   },
   {
    "rank": 31,
@@ -252,11 +252,11 @@
   },
   {
    "rank": 32,
-   "title": "運命さがし",
-   "artist": "マカロニえんぴつ",
-   "songId": "song-810ef7fe",
-   "releaseDate": "2026-09-16",
-   "url": "https://music.apple.com/jp/album/%E9%81%8B%E5%91%BD%E3%81%95%E3%81%8C%E3%81%97/6799944399?i=6799944400"
+   "title": "Subtitle",
+   "artist": "Official髭男dism",
+   "songId": "subtitle",
+   "releaseDate": "2022-10-12",
+   "url": "https://music.apple.com/jp/album/subtitle/1648108987?i=1648108988"
   },
   {
    "rank": 33,
@@ -276,38 +276,6 @@
   },
   {
    "rank": 35,
-   "title": "ROSE",
-   "artist": "HANA",
-   "songId": "rose-hana-f02f1a52",
-   "releaseDate": "2025-04-02",
-   "url": "https://music.apple.com/jp/album/rose/1803063207?i=1803063210"
-  },
-  {
-   "rank": 36,
-   "title": "All I Want for Christmas Is You",
-   "artist": "マライア・キャリー",
-   "songId": "all-i-want-for-christmas-is-you-3fb82229",
-   "releaseDate": "1994-10-28",
-   "url": "https://music.apple.com/jp/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-  },
-  {
-   "rank": 37,
-   "title": "ケセラセラ",
-   "artist": "Mrs. GREEN APPLE",
-   "songId": "que-sera-sera-mga",
-   "releaseDate": "2023-04-25",
-   "url": "https://music.apple.com/jp/album/%E3%82%B1%E3%82%BB%E3%83%A9%E3%82%BB%E3%83%A9/1681600496?i=1681600508"
-  },
-  {
-   "rank": 38,
-   "title": "ダーリン",
-   "artist": "Mrs. GREEN APPLE",
-   "songId": "mrs-green-apple-2",
-   "releaseDate": "2025-01-20",
-   "url": "https://music.apple.com/jp/album/%E3%83%80%E3%83%BC%E3%83%AA%E3%83%B3/1790599503?i=1790599512"
-  },
-  {
-   "rank": 39,
    "title": "Love Options",
    "artist": "BESTie",
    "songId": "love-options-bestie-fe1927f1",
@@ -315,15 +283,31 @@
    "url": "https://music.apple.com/jp/album/love-options/913802950?i=913803072"
   },
   {
-   "rank": 40,
-   "title": "Slidin",
+   "rank": 36,
+   "title": "ROSE",
    "artist": "HANA",
-   "songId": "slidin-hana-9a892969",
-   "releaseDate": "2026-10-29",
-   "url": "https://music.apple.com/jp/album/slidin/6822658970?i=6822658971"
+   "songId": "rose-hana-f02f1a52",
+   "releaseDate": "2025-04-02",
+   "url": "https://music.apple.com/jp/album/rose/1803063207?i=1803063210"
   },
   {
-   "rank": 41,
+   "rank": 37,
+   "title": "All I Want for Christmas Is You",
+   "artist": "マライア・キャリー",
+   "songId": "all-i-want-for-christmas-is-you-3fb82229",
+   "releaseDate": "1994-10-28",
+   "url": "https://music.apple.com/jp/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+  },
+  {
+   "rank": 38,
+   "title": "ケセラセラ",
+   "artist": "Mrs. GREEN APPLE",
+   "songId": "que-sera-sera-mga",
+   "releaseDate": "2023-04-25",
+   "url": "https://music.apple.com/jp/album/%E3%82%B1%E3%82%BB%E3%83%A9%E3%82%BB%E3%83%A9/1681600496?i=1681600508"
+  },
+  {
+   "rank": 39,
    "title": "115万キロのフィルム",
    "artist": "Official髭男dism",
    "songId": "pretender2",
@@ -331,12 +315,28 @@
    "url": "https://music.apple.com/jp/album/115%E4%B8%87%E3%82%AD%E3%83%AD%E3%81%AE%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0/1394013451?i=1394013614"
   },
   {
+   "rank": 40,
+   "title": "ダーリン",
+   "artist": "Mrs. GREEN APPLE",
+   "songId": "mrs-green-apple-2",
+   "releaseDate": "2025-01-20",
+   "url": "https://music.apple.com/jp/album/%E3%83%80%E3%83%BC%E3%83%AA%E3%83%B3/1790599503?i=1790599512"
+  },
+  {
+   "rank": 41,
+   "title": "Dance on Christmas",
+   "artist": "BE:FIRST",
+   "songId": "dance-on-christmas-be-first",
+   "releaseDate": "2026-11-30",
+   "url": "https://music.apple.com/jp/album/dance-on-christmas/6826982161?i=6826982162"
+  },
+  {
    "rank": 42,
-   "title": "I Got Your Back",
-   "artist": "ILLIT & HANA",
-   "songId": "i-got-your-back-illit-hana",
-   "releaseDate": "2026-07-26",
-   "url": "https://music.apple.com/jp/album/i-got-your-back/6792947885?i=6792947886"
+   "title": "Slidin",
+   "artist": "HANA",
+   "songId": "slidin-hana-9a892969",
+   "releaseDate": "2026-10-29",
+   "url": "https://music.apple.com/jp/album/slidin/6822658970?i=6822658971"
   },
   {
    "rank": 43,
@@ -348,11 +348,11 @@
   },
   {
    "rank": 44,
-   "title": "青と夏",
-   "artist": "Mrs. GREEN APPLE",
-   "songId": "mrs-green-apple-aooto",
-   "releaseDate": "2018-07-12",
-   "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%A8%E5%A4%8F/1408505088?i=1408505264"
+   "title": "満ちてゆく",
+   "artist": "藤井 風",
+   "songId": "fujiikaze-michiteyuku",
+   "releaseDate": "2024-03-15",
+   "url": "https://music.apple.com/jp/album/%E6%BA%80%E3%81%A1%E3%81%A6%E3%82%86%E3%81%8F/1733129984?i=1733130377"
   },
   {
    "rank": 45,
@@ -372,22 +372,6 @@
   },
   {
    "rank": 47,
-   "title": "見知らぬ糸",
-   "artist": "スピッツ",
-   "songId": "song-872eb4c5",
-   "releaseDate": "2026-08-07",
-   "url": "https://music.apple.com/jp/album/%E8%A6%8B%E7%9F%A5%E3%82%89%E3%81%AC%E7%B3%B8/6793888333?i=6793888335"
-  },
-  {
-   "rank": 48,
-   "title": "満ちてゆく",
-   "artist": "藤井 風",
-   "songId": "fujiikaze-michiteyuku",
-   "releaseDate": "2024-03-15",
-   "url": "https://music.apple.com/jp/album/%E6%BA%80%E3%81%A1%E3%81%A6%E3%82%86%E3%81%8F/1733129984?i=1733130377"
-  },
-  {
-   "rank": 49,
    "title": "AIZO",
    "artist": "King Gnu",
    "songId": "aizo-king-gnu",
@@ -395,20 +379,36 @@
    "url": "https://music.apple.com/jp/album/aizo/1860538546?i=1860538548"
   },
   {
+   "rank": 48,
+   "title": "I Got Your Back",
+   "artist": "ILLIT & HANA",
+   "songId": "i-got-your-back-illit-hana",
+   "releaseDate": "2026-07-26",
+   "url": "https://music.apple.com/jp/album/i-got-your-back/6792947885?i=6792947886"
+  },
+  {
+   "rank": 49,
+   "title": "青と夏",
+   "artist": "Mrs. GREEN APPLE",
+   "songId": "mrs-green-apple-aooto",
+   "releaseDate": "2018-07-12",
+   "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%A8%E5%A4%8F/1408505088?i=1408505264"
+  },
+  {
    "rank": 50,
+   "title": "見知らぬ糸",
+   "artist": "スピッツ",
+   "songId": "song-872eb4c5",
+   "releaseDate": "2026-08-07",
+   "url": "https://music.apple.com/jp/album/%E8%A6%8B%E7%9F%A5%E3%82%89%E3%81%AC%E7%B3%B8/6793888333?i=6793888335"
+  },
+  {
+   "rank": 51,
    "title": "怪獣の花唄",
    "artist": "Vaundy",
    "songId": "kuru",
    "releaseDate": "2020-05-11",
    "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%8D%A3%E3%81%AE%E8%8A%B1%E5%94%84/1706831732?i=1706832137"
-  },
-  {
-   "rank": 51,
-   "title": "夜の踊り子",
-   "artist": "サカナクション",
-   "songId": "sakanaction-yoru-no-odoriko",
-   "releaseDate": "2013-03-13",
-   "url": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%AE%E8%B8%8A%E3%82%8A%E5%AD%90/604748196?i=604748203"
   },
   {
    "rank": 52,
@@ -420,46 +420,14 @@
   },
   {
    "rank": 53,
-   "title": "Magnetic",
-   "artist": "ILLIT",
-   "songId": "illit-magnetic",
-   "releaseDate": "2024-03-25",
-   "url": "https://music.apple.com/jp/album/magnetic/1736730528?i=1736730541"
+   "title": "夢中",
+   "artist": "BE:FIRST",
+   "songId": "be-first",
+   "releaseDate": "2025-04-25",
+   "url": "https://music.apple.com/jp/album/%E5%A4%A2%E4%B8%AD/1807959955?i=1807959956"
   },
   {
    "rank": 54,
-   "title": "Dance on Christmas",
-   "artist": "BE:FIRST",
-   "songId": "dance-on-christmas-be-first",
-   "releaseDate": "2026-11-30",
-   "url": "https://music.apple.com/jp/album/dance-on-christmas/6826982161?i=6826982162"
-  },
-  {
-   "rank": 55,
-   "title": "Automatic (Remastered 2014)",
-   "artist": "宇多田ヒカル",
-   "songId": "automatic",
-   "releaseDate": "1999-03-10",
-   "url": "https://music.apple.com/jp/album/automatic-remastered-2014/1440763349?i=1440763351"
-  },
-  {
-   "rank": 56,
-   "title": "Pretender",
-   "artist": "Official髭男dism",
-   "songId": "pretender",
-   "releaseDate": "2019-04-17",
-   "url": "https://music.apple.com/jp/album/pretender/1459216693?i=1459216694"
-  },
-  {
-   "rank": 57,
-   "title": "日曜日",
-   "artist": "back number",
-   "songId": "back-number-2-2-2-2-2-2",
-   "releaseDate": "2012-05-30",
-   "url": "https://music.apple.com/jp/album/%E6%97%A5%E6%9B%9C%E6%97%A5/1451567579?i=1451567585"
-  },
-  {
-   "rank": 58,
    "title": "First Love (Remastered 2014)",
    "artist": "宇多田ヒカル",
    "songId": "first-love",
@@ -467,12 +435,44 @@
    "url": "https://music.apple.com/jp/album/first-love-remastered-2014/1440763349?i=1440763358"
   },
   {
+   "rank": 55,
+   "title": "Pretender",
+   "artist": "Official髭男dism",
+   "songId": "pretender",
+   "releaseDate": "2019-04-17",
+   "url": "https://music.apple.com/jp/album/pretender/1459216693?i=1459216694"
+  },
+  {
+   "rank": 56,
+   "title": "Magnetic",
+   "artist": "ILLIT",
+   "songId": "illit-magnetic",
+   "releaseDate": "2024-03-25",
+   "url": "https://music.apple.com/jp/album/magnetic/1736730528?i=1736730541"
+  },
+  {
+   "rank": 57,
+   "title": "Automatic (Remastered 2014)",
+   "artist": "宇多田ヒカル",
+   "songId": "automatic",
+   "releaseDate": "1999-03-10",
+   "url": "https://music.apple.com/jp/album/automatic-remastered-2014/1440763349?i=1440763351"
+  },
+  {
+   "rank": 58,
+   "title": "日曜日",
+   "artist": "back number",
+   "songId": "back-number-2-2-2-2-2-2",
+   "releaseDate": "2012-05-30",
+   "url": "https://music.apple.com/jp/album/%E6%97%A5%E6%9B%9C%E6%97%A5/1451567579?i=1451567585"
+  },
+  {
    "rank": 59,
-   "title": "夢中",
-   "artist": "BE:FIRST",
-   "songId": "be-first",
-   "releaseDate": "2025-04-25",
-   "url": "https://music.apple.com/jp/album/%E5%A4%A2%E4%B8%AD/1807959955?i=1807959956"
+   "title": "夜の踊り子",
+   "artist": "サカナクション",
+   "songId": "sakanaction-yoru-no-odoriko",
+   "releaseDate": "2013-03-13",
+   "url": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%AE%E8%B8%8A%E3%82%8A%E5%AD%90/604748196?i=604748203"
   },
   {
    "rank": 60,
@@ -484,22 +484,6 @@
   },
   {
    "rank": 61,
-   "title": "きらり",
-   "artist": "藤井 風",
-   "songId": "matenrou",
-   "releaseDate": "2021-05-21",
-   "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%82%89%E3%82%8A/1564752132?i=1564752145"
-  },
-  {
-   "rank": 62,
-   "title": "Five",
-   "artist": "嵐",
-   "songId": "five",
-   "releaseDate": "2026-03-04",
-   "url": "https://music.apple.com/jp/album/five/1879524863?i=1879525016"
-  },
-  {
-   "rank": 63,
    "title": "Wherever you are",
    "artist": "ONE OK ROCK",
    "songId": "oneokrock-wherever-you-are",
@@ -507,7 +491,15 @@
    "url": "https://music.apple.com/jp/album/wherever-you-are/1838917127?i=1838917139"
   },
   {
-   "rank": 64,
+   "rank": 62,
+   "title": "GiiiRIP",
+   "artist": "BIGBANG",
+   "songId": "giiirip-bigbang",
+   "releaseDate": "2026-11-20",
+   "url": "https://music.apple.com/jp/album/giiirip/6835788955?i=6835789167"
+  },
+  {
+   "rank": 63,
    "title": "NEON",
    "artist": "A2O & A2O LITE",
    "songId": "neon-a2o-a2o-lite-d83e8130",
@@ -515,12 +507,20 @@
    "url": "https://music.apple.com/jp/album/neon/6820428726?i=6820428730"
   },
   {
+   "rank": 64,
+   "title": "きらり",
+   "artist": "藤井 風",
+   "songId": "matenrou",
+   "releaseDate": "2021-05-21",
+   "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%82%89%E3%82%8A/1564752132?i=1564752145"
+  },
+  {
    "rank": 65,
-   "title": "時空超えてユニバース",
-   "artist": "M!LK",
-   "songId": "m-lk-7739d1bb",
-   "releaseDate": "2026-09-07",
-   "url": "https://music.apple.com/jp/album/%E6%99%82%E7%A9%BA%E8%B6%85%E3%81%88%E3%81%A6%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B9/6803798492?i=6803798494"
+   "title": "アイラブユー",
+   "artist": "back number",
+   "songId": "yura-yura",
+   "releaseDate": "2022-10-24",
+   "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%96%E3%83%A6%E3%83%BC/1648411350?i=1648411352"
   },
   {
    "rank": 66,
@@ -532,19 +532,19 @@
   },
   {
    "rank": 67,
-   "title": "アイラブユー",
-   "artist": "back number",
-   "songId": "yura-yura",
-   "releaseDate": "2022-10-24",
-   "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%96%E3%83%A6%E3%83%BC/1648411350?i=1648411352"
+   "title": "時空超えてユニバース",
+   "artist": "M!LK",
+   "songId": "m-lk-7739d1bb",
+   "releaseDate": "2026-09-07",
+   "url": "https://music.apple.com/jp/album/%E6%99%82%E7%A9%BA%E8%B6%85%E3%81%88%E3%81%A6%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B9/6803798492?i=6803798494"
   },
   {
    "rank": 68,
-   "title": "怪獣",
-   "artist": "サカナクション",
-   "songId": "song-95040404",
-   "releaseDate": "2025-02-20",
-   "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%8D%A3/1795905599?i=1795905600"
+   "title": "Five",
+   "artist": "嵐",
+   "songId": "five",
+   "releaseDate": "2026-03-04",
+   "url": "https://music.apple.com/jp/album/five/1879524863?i=1879525016"
   },
   {
    "rank": 69,
@@ -556,14 +556,6 @@
   },
   {
    "rank": 70,
-   "title": "Magic",
-   "artist": "Mrs. GREEN APPLE",
-   "songId": "mrs-green-apple-magic",
-   "releaseDate": "2023-06-14",
-   "url": "https://music.apple.com/jp/album/magic/1691229798?i=1691229801"
-  },
-  {
-   "rank": 71,
    "title": "夜に駆ける",
    "artist": "YOASOBI",
    "songId": "yoru-ni-kakeru",
@@ -571,12 +563,20 @@
    "url": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%AB%E9%A7%86%E3%81%91%E3%82%8B/1490256978?i=1490256995"
   },
   {
+   "rank": 71,
+   "title": "怪獣",
+   "artist": "サカナクション",
+   "songId": "song-95040404",
+   "releaseDate": "2025-02-20",
+   "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%8D%A3/1795905599?i=1795905600"
+  },
+  {
    "rank": 72,
-   "title": "GiiiRIP",
-   "artist": "BIGBANG",
-   "songId": "giiirip-bigbang",
-   "releaseDate": "2026-11-20",
-   "url": "https://music.apple.com/jp/album/giiirip/6835788955?i=6835789167"
+   "title": "Magic",
+   "artist": "Mrs. GREEN APPLE",
+   "songId": "mrs-green-apple-magic",
+   "releaseDate": "2023-06-14",
+   "url": "https://music.apple.com/jp/album/magic/1691229798?i=1691229801"
   },
   {
    "rank": 73,
@@ -596,19 +596,19 @@
   },
   {
    "rank": 75,
-   "title": "スパークル",
-   "artist": "RADWIMPS",
-   "songId": "sparkle",
-   "releaseDate": "2016-11-23",
-   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%91%E3%83%BC%E3%82%AF%E3%83%AB/1518843994?i=1518845612"
+   "title": "ドライフラワー",
+   "artist": "優里",
+   "songId": "dry-flower",
+   "releaseDate": "2020-10-25",
+   "url": "https://music.apple.com/jp/album/%E3%83%89%E3%83%A9%E3%82%A4%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC/1534620182?i=1534620183"
   },
   {
    "rank": 76,
-   "title": "GOOD DAY",
-   "artist": "Mrs. GREEN APPLE",
-   "songId": "good-day-mrs-green-apple",
-   "releaseDate": "2025-09-28",
-   "url": "https://music.apple.com/jp/album/good-day/1841344389?i=1841344390"
+   "title": "Lemon",
+   "artist": "米津玄師",
+   "songId": "lemon",
+   "releaseDate": "2018-02-12",
+   "url": "https://music.apple.com/jp/album/lemon/1538265733?i=1538265741"
   },
   {
    "rank": 77,
@@ -620,19 +620,19 @@
   },
   {
    "rank": 78,
-   "title": "ドライフラワー",
-   "artist": "優里",
-   "songId": "dry-flower",
-   "releaseDate": "2020-10-25",
-   "url": "https://music.apple.com/jp/album/%E3%83%89%E3%83%A9%E3%82%A4%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC/1534620182?i=1534620183"
+   "title": "GOOD DAY",
+   "artist": "Mrs. GREEN APPLE",
+   "songId": "good-day-mrs-green-apple",
+   "releaseDate": "2025-09-28",
+   "url": "https://music.apple.com/jp/album/good-day/1841344389?i=1841344390"
   },
   {
    "rank": 79,
-   "title": "Lemon",
-   "artist": "米津玄師",
-   "songId": "lemon",
-   "releaseDate": "2018-02-12",
-   "url": "https://music.apple.com/jp/album/lemon/1538265733?i=1538265741"
+   "title": "JANE DOE",
+   "artist": "米津玄師 & 宇多田ヒカル",
+   "songId": "jane-doe",
+   "releaseDate": "2025-09-22",
+   "url": "https://music.apple.com/jp/album/jane-doe/1840081735?i=1840081736"
   },
   {
    "rank": 80,
@@ -644,38 +644,6 @@
   },
   {
    "rank": 81,
-   "title": "ブルーアンビエンス (feat. asmi)",
-   "artist": "Mrs. GREEN APPLE",
-   "songId": "feat-asmi-mrs-green-apple-310f743c",
-   "releaseDate": "2022-06-15",
-   "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%B3%E3%83%93%E3%82%A8%E3%83%B3%E3%82%B9-feat-asmi/1627629613?i=1627629624"
-  },
-  {
-   "rank": 82,
-   "title": "Tiger",
-   "artist": "HANA",
-   "songId": "tiger-hana-9bef4741",
-   "releaseDate": "2025-04-23",
-   "url": "https://music.apple.com/jp/album/tiger/1808822132?i=1808822211"
-  },
-  {
-   "rank": 83,
-   "title": "JANE DOE",
-   "artist": "米津玄師 & 宇多田ヒカル",
-   "songId": "jane-doe",
-   "releaseDate": "2025-09-22",
-   "url": "https://music.apple.com/jp/album/jane-doe/1840081735?i=1840081736"
-  },
-  {
-   "rank": 84,
-   "title": "怪盗",
-   "artist": "back number",
-   "songId": "back-number-2-2-2-2",
-   "releaseDate": "2021-05-24",
-   "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%9B%97/1566811794?i=1566811795"
-  },
-  {
-   "rank": 85,
    "title": "Never Grow Up",
    "artist": "ちゃんみな",
    "songId": "never-grow-up",
@@ -683,23 +651,47 @@
    "url": "https://music.apple.com/jp/album/never-grow-up/1468137281?i=1468137287"
   },
   {
+   "rank": 82,
+   "title": "ブルーアンビエンス (feat. asmi)",
+   "artist": "Mrs. GREEN APPLE",
+   "songId": "feat-asmi-mrs-green-apple-310f743c",
+   "releaseDate": "2022-06-15",
+   "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%B3%E3%83%93%E3%82%A8%E3%83%B3%E3%82%B9-feat-asmi/1627629613?i=1627629624"
+  },
+  {
+   "rank": 83,
+   "title": "怪盗",
+   "artist": "back number",
+   "songId": "back-number-2-2-2-2",
+   "releaseDate": "2021-05-24",
+   "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%9B%97/1566811794?i=1566811795"
+  },
+  {
+   "rank": 84,
+   "title": "スパークル",
+   "artist": "RADWIMPS",
+   "songId": "sparkle",
+   "releaseDate": "2016-11-23",
+   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%91%E3%83%BC%E3%82%AF%E3%83%AB/1518843994?i=1518845612"
+  },
+  {
+   "rank": 85,
+   "title": "Tiger",
+   "artist": "HANA",
+   "songId": "tiger-hana-9bef4741",
+   "releaseDate": "2025-04-23",
+   "url": "https://music.apple.com/jp/album/tiger/1808822132?i=1808822211"
+  },
+  {
    "rank": 86,
-   "title": "烏 - Raven",
-   "artist": "米津玄師",
-   "songId": "raven",
-   "releaseDate": "2026-06-15",
-   "url": "https://music.apple.com/jp/album/%E7%83%8F-raven/6774039193?i=6774039202"
+   "title": "声をきかせて",
+   "artist": "BIGBANG",
+   "songId": "bigbang-321822b3",
+   "releaseDate": "2009-01-01",
+   "url": "https://music.apple.com/jp/album/%E5%A3%B0%E3%82%92%E3%81%8D%E3%81%8B%E3%81%9B%E3%81%A6/1445118452?i=1445118460"
   },
   {
    "rank": 87,
-   "title": "どうしてもどうしても",
-   "artist": "back number",
-   "songId": "back-number-2-2",
-   "releaseDate": "2025-12-27",
-   "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E3%82%82%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E3%82%82/1860453443?i=1860453512"
-  },
-  {
-   "rank": 88,
    "title": "イエスタデイ",
    "artist": "Official髭男dism",
    "songId": "official-dism-2-2-2",
@@ -707,7 +699,23 @@
    "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%82%A8%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A4/1479397582?i=1479397583"
   },
   {
+   "rank": 88,
+   "title": "どうしてもどうしても",
+   "artist": "back number",
+   "songId": "back-number-2-2",
+   "releaseDate": "2025-12-27",
+   "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E3%82%82%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E3%82%82/1860453443?i=1860453512"
+  },
+  {
    "rank": 89,
+   "title": "烏 - Raven",
+   "artist": "米津玄師",
+   "songId": "raven",
+   "releaseDate": "2026-06-15",
+   "url": "https://music.apple.com/jp/album/%E7%83%8F-raven/6774039193?i=6774039202"
+  },
+  {
+   "rank": 90,
    "title": "SAD SONG",
    "artist": "ちゃんみな",
    "songId": "sad-song",
@@ -715,31 +723,7 @@
    "url": "https://music.apple.com/jp/album/sad-song/1468137281?i=1468137516"
   },
   {
-   "rank": 90,
-   "title": "インフェルノ",
-   "artist": "Mrs. GREEN APPLE",
-   "songId": "inferno-mga",
-   "releaseDate": "2019-07-18",
-   "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A7%E3%83%AB%E3%83%8E/1471459431?i=1471459432"
-  },
-  {
    "rank": 91,
-   "title": "チェリー",
-   "artist": "スピッツ",
-   "songId": "cherry",
-   "releaseDate": "1996-04-10",
-   "url": "https://music.apple.com/jp/album/%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC/1440746376?i=1440747285"
-  },
-  {
-   "rank": 92,
-   "title": "風神",
-   "artist": "Vaundy",
-   "songId": "vaundy-fujin",
-   "releaseDate": "2024-10-12",
-   "url": "https://music.apple.com/jp/album/%E9%A2%A8%E7%A5%9E/1771366340?i=1771366342"
-  },
-  {
-   "rank": 93,
    "title": "ベルベットの詩",
    "artist": "back number",
    "songId": "back-number-2-2-2-2-2",
@@ -747,20 +731,36 @@
    "url": "https://music.apple.com/jp/album/%E3%83%99%E3%83%AB%E3%83%99%E3%83%83%E3%83%88%E3%81%AE%E8%A9%A9/1639449124?i=1639449127"
   },
   {
-   "rank": 94,
-   "title": "NON STOP",
-   "artist": "HANA",
-   "songId": "non-stop-hana-62d21b0e",
-   "releaseDate": "2025-12-05",
-   "url": "https://music.apple.com/jp/album/non-stop/1854334752?i=1854334753"
-  },
-  {
-   "rank": 95,
+   "rank": 92,
    "title": "恋の前ならえ",
    "artist": "Official髭男dism",
    "songId": "official-dism-2-2-2-2-2",
    "releaseDate": "2015-04-22",
    "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E5%89%8D%E3%81%AA%E3%82%89%E3%81%88/1024006746?i=1024006762"
+  },
+  {
+   "rank": 93,
+   "title": "インフェルノ",
+   "artist": "Mrs. GREEN APPLE",
+   "songId": "inferno-mga",
+   "releaseDate": "2019-07-18",
+   "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A7%E3%83%AB%E3%83%8E/1471459431?i=1471459432"
+  },
+  {
+   "rank": 94,
+   "title": "風神",
+   "artist": "Vaundy",
+   "songId": "vaundy-fujin",
+   "releaseDate": "2024-10-12",
+   "url": "https://music.apple.com/jp/album/%E9%A2%A8%E7%A5%9E/1771366340?i=1771366342"
+  },
+  {
+   "rank": 95,
+   "title": "チェリー",
+   "artist": "スピッツ",
+   "songId": "cherry",
+   "releaseDate": "1996-04-10",
+   "url": "https://music.apple.com/jp/album/%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC/1440746376?i=1440747285"
   },
   {
    "rank": 96,
@@ -772,14 +772,22 @@
   },
   {
    "rank": 97,
-   "title": "声をきかせて",
-   "artist": "BIGBANG",
-   "songId": "bigbang-321822b3",
-   "releaseDate": "2009-01-01",
-   "url": "https://music.apple.com/jp/album/%E5%A3%B0%E3%82%92%E3%81%8D%E3%81%8B%E3%81%9B%E3%81%A6/1445118452?i=1445118460"
+   "title": "花束を君に",
+   "artist": "宇多田ヒカル",
+   "songId": "hanataba-wo-kimini-utada",
+   "releaseDate": "2016-04-15",
+   "url": "https://music.apple.com/jp/album/%E8%8A%B1%E6%9D%9F%E3%82%92%E5%90%9B%E3%81%AB/1428766398?i=1428767877"
   },
   {
    "rank": 98,
+   "title": "NON STOP",
+   "artist": "HANA",
+   "songId": "non-stop-hana-62d21b0e",
+   "releaseDate": "2025-12-05",
+   "url": "https://music.apple.com/jp/album/non-stop/1854334752?i=1854334753"
+  },
+  {
+   "rank": 99,
    "title": "愛を伝えたいだとか",
    "artist": "あいみょん",
    "songId": "aimyon-ikitekoidesu",
@@ -787,20 +795,12 @@
    "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%82%92%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%A0%E3%81%A8%E3%81%8B/6798303682?i=6798303686"
   },
   {
-   "rank": 99,
+   "rank": 100,
    "title": "今夜このまま",
    "artist": "あいみょん",
    "songId": "konya-kono-mama-aimyon",
    "releaseDate": "2018-10-25",
    "url": "https://music.apple.com/jp/album/%E4%BB%8A%E5%A4%9C%E3%81%93%E3%81%AE%E3%81%BE%E3%81%BE/1438144187?i=1438144188"
-  },
-  {
-   "rank": 100,
-   "title": "花束を君に",
-   "artist": "宇多田ヒカル",
-   "songId": "hanataba-wo-kimini-utada",
-   "releaseDate": "2016-04-15",
-   "url": "https://music.apple.com/jp/album/%E8%8A%B1%E6%9D%9F%E3%82%92%E5%90%9B%E3%81%AB/1428766398?i=1428767877"
   }
  ]
 }
